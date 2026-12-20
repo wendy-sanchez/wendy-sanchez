@@ -132,7 +132,7 @@ I enjoy combining analytical thinking with creativity, whether I'm designing a s
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/wendy-sanchez-cabrejos/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/wendy-sanchez)
-[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:wendy.sagit8@gmail.com)
+[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:wendy.sagit8@gmail.com)
 
 Thanks for stopping by. Feel free to explore my projects and join me on this journey through software development and AI engineering.
 
